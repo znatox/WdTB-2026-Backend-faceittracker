@@ -58,6 +58,7 @@
       <li><b>LAB 01:</b> nazwa projektu, konta zespołu, wizytówka</li>
       <li><b>LAB 02:</b> Utworzono 3 encje (Player, FaceitMatch, Tournament)  z wymaganymi kolumnami i ograniczeniami NOT NULL oraz wypełniono je danymi w data.sql.</li>
       <li><b>LAB 03:</b> Rozbudowaliśmy bazę do 5 tabel (doszły encje Team i PlayerMatchStat), spięliśmy wszystko relacjami z FetchType.LAZY (@OneToOne gracz–konto, @ManyToOne/@OneToMany gracz–drużyna i mecz–turniej oraz wiele-do-wielu przez PlayerMatchStat), uzupełniliśmy dane w data.sql i dodaliśmy diagram w SCHEMAT.md.</li>
+        <li><b>LAB 04:</b> Rozbudowaliśmy FaceitTracker o repozytoria JPA i zapytania dotyczące meczów oraz statystyk graczy CS2. Dodaliśmy wyszukiwanie meczów według nazwy turnieju (P1), wyszukiwanie graczy na podstawie liczby zabójstw (P2) oraz zestawienie statystyk graczy z liczbą rozegranych meczów i średnią liczbą zabójstw (P3). Przygotowaliśmy testy repozytoriów z użyciem @DataJpaTest.</li>
     </ul>
 
     <p class="muted">Na kolejnych laboratoriach dopisujcie tu kolejne punkty.</p>
